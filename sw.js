@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='bewerbungsmanager-static-v21';
+const CACHE='bewerbungsmanager-static-v22';
 const ROOT=new URL(self.registration.scope);
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const MAX=20*1024*1024;
